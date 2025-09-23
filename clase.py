@@ -6,7 +6,7 @@ class Producto:
         self.cantidad = cantidad
 
     def __str__(self):
-        return " Descrip: {:<6} | Tipo: {:<3} | Estado: {:<3} | Cant: {:<8} " .format(self.descripcion, self.tipo, self.estado, self.cantidad)
+        return " Descrip: {:<10} | Tipo: {:<3} | Estado: {:<3} | Cant: {:<8} " .format(self.descripcion, self.tipo, self.estado, self.cantidad)
 
 def generar_linea(prod):
     linea = prod.descripcion + ";" + str(prod.tipo) + ";"
@@ -22,8 +22,6 @@ def procesar_linea(linea):
 
     prod = Producto(desc, tipo, estado, cantidad)
     return prod
-
-
 
 
 if __name__ == '__main__':
