@@ -3,7 +3,7 @@ import random
 from clase import *
 
 def generar_archivo():
-    descrip = ("Agua 1.5")
+    descrip = ["Agua 1.5L","Pepsi"]
     m = open("productos.csv","wt")
     n = int(input("Ingrese la cant de productos "))
     for i in range(n):
@@ -18,14 +18,14 @@ def generar_archivo():
     m.close()
 
 def mostrar_archivo():
-    arch = "producto.csv"
+    arch = "productos.csv"
     if not os.path.exists(arch):
         print("No existe el archivo ")
         return
     m = open(arch,"rt")
     for linea in m:
         if linea[-1] == "\n":
-            linea == linea[:-1]
+            linea = linea[:-1]
         prod = procesar_linea(linea)
         print(prod)
     m.close()
@@ -56,5 +56,5 @@ def principal() :
     print("Fin.")
 
 if __name__ == '__main__':
-
     principal()
+
