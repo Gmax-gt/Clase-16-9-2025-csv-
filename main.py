@@ -13,7 +13,7 @@ def generar_archivo():
         stock = random.randint(0,2000)
 
         prod = Producto(desc, tipo, estado, stock)
-        linea = generar_archivo(prod)
+        linea = generar_linea(prod)
         m.write(linea)
     m.close()
 
@@ -56,4 +56,5 @@ def principal() :
     print("Fin.")
 
 if __name__ == '__main__':
+
     principal()
